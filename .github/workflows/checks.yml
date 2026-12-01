@@ -81,7 +81,7 @@ jobs:
   secret-scan:
     permissions:
       contents: read
-    uses: valuecodes/maintain-kit/.github/workflows/secret-scan.yml@e5bf1d24a413d9312cd2051c39ef44ddd9358be5 # v1.0.0
+    uses: valuecodes/maintain-kit/.github/workflows/secret-scan.yml@d2a2abddafb0e2ff53818d43ea87b046a28c48ec # v1.0.2
 
   codeql:
     name: codeql (${{ matrix.language }})
@@ -105,14 +105,14 @@ jobs:
       # Advanced setup: turn OFF "default setup" under Settings → Code security,
       # or GitHub rejects these uploads. No build step is needed.
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@24c54180a607b1449ed407dd24f251e4e9147c8d # v4.38.3
+        uses: github/codeql-action/init@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
         with:
           languages: ${{ matrix.language }}
           build-mode: none
           queries: security-extended
 
       - name: Analyze
-        uses: github/codeql-action/analyze@24c54180a607b1449ed407dd24f251e4e9147c8d # v4.38.3
+        uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
         with:
           category: "/language:${{ matrix.language }}"
 
@@ -121,4 +121,4 @@ jobs:
   workflow-lint:
     permissions:
       contents: read
-    uses: valuecodes/maintain-kit/.github/workflows/workflow-lint.yml@e5bf1d24a413d9312cd2051c39ef44ddd9358be5 # v1.0.0
+    uses: valuecodes/maintain-kit/.github/workflows/workflow-lint.yml@d2a2abddafb0e2ff53818d43ea87b046a28c48ec # v1.0.2
