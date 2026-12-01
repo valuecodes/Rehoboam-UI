@@ -21,4 +21,4 @@ jobs:
       pull-requests: write # open, edit and close the PRs
       actions: write # required by the called job even without ci-workflow
       issues: read # link the dashboard issue
-    uses: valuecodes/maintain-kit/.github/workflows/updates.yml@e5bf1d24a413d9312cd2051c39ef44ddd9358be5 # v1.0.0
+    uses: valuecodes/maintain-kit/.github/workflows/updates.yml@d2a2abddafb0e2ff53818d43ea87b046a28c48ec # v1.0.2
